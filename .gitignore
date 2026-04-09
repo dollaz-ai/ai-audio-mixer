@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+input/*.mp4
+input/*.mov
+input/*.webm
+output/*.mp4
+output/*.mov
+output/*.webm
